@@ -18,7 +18,7 @@ A deterministic decision layer merges the outputs of all three agents. The syste
 ##  Live Demo & Step-by-Step Teacher Instructions
 
 **You can access the deployed Streamlit interface here:**
- **[https://insurance-fraud-agents.streamlit.app/](at https://ikrame-insurance-frauddetection.streamlit.app)**
+ ** https://ikrame-insurance-fraud-detection.streamlit.app   **
 
 > ⚠️ **IMPORTANT: HOW TO TEST THE LIVE DEMO**
 > The interface is deployed on Streamlit Cloud. However, to protect privacy and avoid API costs, the **Text Agent (Transformer)** uses a local Large Language Model (LLM) via Ollama.
