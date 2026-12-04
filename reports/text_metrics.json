@@ -1,0 +1,45 @@
+{
+  "n_claims": 674,
+  "n_fraud": 73,
+  "pr_auc_random_baseline": 0.1083,
+  "naive_bayes_alpha_0.1": {
+    "roc_auc": [
+      0.4215,
+      0.0566
+    ],
+    "pr_auc": [
+      0.1064,
+      0.0173
+    ]
+  },
+  "naive_bayes_alpha_0.5": {
+    "roc_auc": [
+      0.4372,
+      0.079
+    ],
+    "pr_auc": [
+      0.1183,
+      0.0322
+    ]
+  },
+  "naive_bayes_alpha_1.0": {
+    "roc_auc": [
+      0.4487,
+      0.0837
+    ],
+    "pr_auc": [
+      0.126,
+      0.0384
+    ]
+  },
+  "dummy_baseline": {
+    "roc_auc": [
+      0.5,
+      0.0
+    ],
+    "pr_auc": [
+      0.1083,
+      0.0034
+    ]
+  }
+}
